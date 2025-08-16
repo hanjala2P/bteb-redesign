@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spi</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/logo/spi-logo.png" type="image/x-icon">
+    
+</head>
+<body>
+ <!-- header start from here section  -->
+     <header>
+        <!-- nav bar is here -->
+        <nav class="flex justify-between align-center px-20 ">
+            <div class="nav-left flex align-center justify-center gap-4">
+                <img src="assets/logo/spi-logo.png" alt="spi-logo">
+                <h2 class="text-4xl text-white font-medium "  >SPI</h2>
+            </div>
+            <div class="center">
+                <ul class="flex gap-16 text-white">
+                    <li><a href="home">Home</a></li>
+                    <li><a href="home">Department</a></li>
+                    <li><a href="home">Gallery</a></li>
+                    <li><a href="home">About Curriculum</a></li>
+                    <li><a href="home">Contact us </a></li>
+                </ul>
+            </div>
+            <div class="right flex align-center justify-center items-center gap-8">
+                <p class="text-white">ENG</p>
+                <input class="bg-neutral-100 indent-12 rounded-lg" type="text" name="Search" id="nav-search" placeholder="Search">
+            </div>
+        </nav>
+        <!-- nav end here -->
+
+
+        <!-- this is hero section -->
+         <section class="hero  justify-center">   
+            <div class="hero-top flex flex-col  justify-center items-center ">
+                <div  class="flex items-center gap-6 mt-24">
+                    <img class="w-16 h-16" src="assets/logo/govt-logo.png" alt="">
+                <H1 id="hero-title">SIRAJGANJ POLYTECHNIC INSTITUTE</H1>
+                </div>
+                <P class=" h--sub-title ">A beacon of technical excellence in Northern Bangladesh. Empowering youth with hands-on technical skills. Committed to quality polytechnic education. Where Innovation Meets Practical Skills. Learn. Build</P>
+            </div>
+            <div class="hero-center flex justify-center gap-2 mt-16">
+                <button class="w-60 h-12 bg-purple-600 text-white rounded-lg shadow hover:bg-purple-200 transition duration-200">
+                    Explore Now
+                </button>
+                <!-- <button class="w-60 h-12 bg-purple-600 text-white rounded-lg shadow hover:bg-green-200 transition duration-200">
+                    View More
+                </button> -->
+            </div>
+            <!-- <div class="hero-center"><button class="w-60 h-12 bg-purple-600 text-white rounded-lg shadow hover:bg-blue-700 transition duration-200">view more</button></div> -->
+            <div class="hero-bottom flex gap-16 justify-center mt-32">
+                <div class="student flex flex-col bg-white w-80 h-40 rounded-lg shadow-lg justify-center items-center gap-2">
+                    <img class=" w-16 h-16" src="assets/logo/st.png" alt="">
+                    <h4 class="text-1xl  font-medium text-purple-600" >Total student</h4>
+                    <h2 class="text-2xl  font-medium text-purple-600">16k+</h2>
+                </div>
+                <div class="student flex flex-col bg-white w-80 h-40 rounded-lg shadow-lg justify-center items-center gap-2">
+                    <img class=" w-16 h-16" src="assets/logo/st.png" alt="">
+                    <h4 class="text-1xl  font-medium text-purple-600" >Total student</h4>
+                    <h2 class="text-2xl  font-medium text-purple-600">16k+</h2>
+                </div>
+                <div class="student flex flex-col bg-white w-80 h-40 rounded-lg shadow-lg justify-center items-center gap-2">
+                    <img class=" w-16 h-16" src="assets/logo/st.png" alt="">
+                    <h4 class="text-1xl  font-medium text-purple-600" >Total student</h4>
+                    <h2 class="text-2xl  font-medium text-purple-600">16k+</h2>
+                </div>
+            </div>
+         </section>
+     </header>
+   <!-- header end from here section  -->
+
+    <!-- main start from here section  -->
+    <main>
+        <!-- this is notice board section -->
+        <section class="notice-board px-20">
+            <!-- Notice Board -->
+  <section>
+    <!-- <div class="flex justify-between border-b-1 border-neutral-400 h-12  mt-20 px-4">
+        <h2 class="text-2xl font-semibold">Notice Board</h2>
+    <p><a class="text-purple-600" href="">See more...</a></p>
+    </div>
+    <div class="flex justify-between px-4  text-white bg-purple-600 p-2  rounded-sm mt-2 ">
+        <h2 class=" font-medium text-1xl py-3">Notice Board</h2>
+    <p><button class="px-6 py-3 rounded-lg bg-purple-200  text-purple-600">Show all</button></p>
+    </div> -->
+   <section class="notice-board mt-12 mx-auto ">
+  <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+    <h2 class="text-3xl font-bold">Notice board</h2>
+    <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+  </div>
+  <div class="bg-purple-600 rounded-t-lg px-4 py-3 flex justify-between items-center mt-4">
+    <h3 class="text-white text-lg font-semibold">Recent notice</h3>
+    <button class="px-6 py-2 rounded-lg bg-purple-200 text-purple-600 font-medium">Show all</button>
+  </div>
+  <div class="bg-white px-4 py-4 border-x border-b border-gray-300 rounded-b-lg">
+    <div class="flex gap-4 mb-4">
+      <div class="relative">
+        <button class="border border-gray-300 rounded-lg px-4 py-2 text-gray-600 flex items-center gap-2">
+          Date Filter
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+      </div>
+      <div class="flex-1 relative">
+        <input type="text" placeholder="Search" class="border border-gray-300 rounded-lg pl-10 pr-4 py-2 w-full focus:outline-none" />
+        <svg class="absolute left-3 top-2.5 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" stroke-width="2"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+    <table class="w-full border border-gray-300 rounded-lg overflow-hidden border  ">
+      <thead class="">
+        <tr class="bg-gray-100">
+          <th class="py-3 px-4 text-left font-semibold text-gray-700 w-40">Date</th>
+          <th class="py-3 px-4 text-left font-semibold text-gray-700">Heading</th>
+          <th class="py-3 px-4 text-center font-semibold text-gray-700 w-38">PDF</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td class="py-2 px-4 border-r border-gray-400">28-07-2025</td>
+          <td class="py-2 px-4 ">Notice regarding distribution of answer sheets for Diploma in Engineering Curriculum Examination 2024</td>
+          <td class="py-2 px-4 text-center">
+            <img src="assets/logo/pdf .png" alt="PDF" class="w-8 h-8 mx-auto">
+          </td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-2 px-4 border-r border-gray-400">27-07-2025</td>
+          <td class="py-2 px-4">Admission notice for diploma level government institutions</td>
+          <td class="py-2 px-4 text-center">
+            <img src="assets/logo/pdf .png" alt="PDF" class="w-8 h-8 mx-auto">
+          </td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-2 px-4 border-r border-gray-400">27-07-2025</td>
+          <td class="py-2 px-4">Diploma in Textile Engineering Curriculum Schedule (July, 2025 - January, 2026)</td>
+          <td class="py-2 px-4 text-center">
+            <img src="assets/logo/pdf .png" alt="PDF" class="w-8 h-8 mx-auto">
+          </td>
+        </tr>
+        <tr class="border-b">
+          <td class="py-2 px-4 border-r border-gray-400">24-07-2025</td>
+          <td class="py-2 px-4">Condolence message</td>
+          <td class="py-2 px-4 text-center">
+            <img src="assets/logo/pdf .png" alt="PDF" class="w-8 h-8 mx-auto">
+          </td>
+        </tr>
+        <tr class="border-b" >
+          <td class="py-2 px-4 border-r border-gray-400">28-07-2025</td>
+          <td class="py-2 px-4 ">Notice regarding distribution of answer sheets for Diploma in Engineering Curriculum Examination 2024</td>
+          <td class="py-2 px-4 text-center">
+            <img src="assets/logo/pdf .png" alt="PDF" class="w-8 h-8 mx-auto">
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+  </section>
+        </section>
+        <!-- notice section end here -->
+
+        <!-- department section here -->
+         <section class="department px-20 mt-12">
+             <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+             <h2 class="text-3xl font-bold">Department</h2>
+             <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+              </div>
+                <div class="department-cards flex gap-4 p-4 mt-4 overflow-hidden">
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                       
+                        <h3 class="text-lg text-center w-64">Department of Computer Science</h3>
+                        <img class="w-16 h-16 mx-auto" src="assets/logo/cst.png" alt="Department 1">
+                    </div>
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                        
+                        <h3 class="text-lg text-center w-64">Department of Civil Engineering</h3>
+                        <img class="w-16 h-16 mb-2 mx-auto" src="assets/logo/architecture.png" alt="Department 2">
+                    </div>
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                        
+                        <h3 class="text-lg text-center w-64 ">Department of Electrical Engineering</h3>
+                        <img class="w-16 h-16 mb-2 mx-auto" src="assets/logo/emt.png" alt="Department 3">
+                        
+                    </div>
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                        
+                        <h3 class="text-lg text-center w-64 ">Department of Electrical Engineering</h3>
+                        <img class="w-16 h-16 mb-2 mx-auto" src="assets/logo/emt.png" alt="Department 3">
+                        
+                    </div>
+                
+         </section>
+
+            <!-- department section end here -->
+
+        <!-- event section here -->
+        <section class="event px-20 pt-12">
+  <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+    <h2 class="text-3xl font-bold">Event</h2>
+    <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+  </div>
+  <div class="mt-6">
+    <table class="w-full rounded-lg overflow-hidden">
+      <thead>
+        <tr class="bg-purple-700 text-white rounded-t-lg">
+          <th class="py-3 px-4 text-left">Event Name</th>
+          <th class="py-3 px-4 text-left">Date</th>
+          <th class="py-3 px-4 text-left">Time</th>
+          <th class="py-3 px-4 text-left">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="bg-purple-50">
+          <td class="py-3 px-4">Victory day</td>
+          <td class="py-3 px-4">16 December</td>
+          <td class="py-3 px-4">8.00 AM</td>
+          <td class="py-3 px-4 text-blue-600 font-medium">Up coming</td>
+        </tr>
+        <tr class="bg-purple-50">
+          <td class="py-3 px-4">Victory day</td>
+          <td class="py-3 px-4">16 December</td>
+          <td class="py-3 px-4">8.00 AM</td>
+          <td class="py-3 px-4 text-green-600 font-medium">Progressing</td>
+        </tr>
+        <tr class="bg-purple-50">
+          <td class="py-3 px-4">Victory day</td>
+          <td class="py-3 px-4">16 December</td>
+          <td class="py-3 px-4">8.00 AM</td>
+          <td class="py-3 px-4 text-red-600 font-medium">End</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+         
+         <!-- event section end here -->
+
+         <!-- about cariculam section start   here -->
+        <section class="gallery">
+            <section class="Gallery px-20 mt-12">
+  <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+    <h2 class="text-3xl font-bold">Gallery</h2>
+    <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+  </div>
+  <div class="flex gap-8 mt-6">
+    <div class="video w-1/2">
+      <iframe 
+        width="100%" 
+        height="315" 
+        src="https://www.youtube.com/embed/Re_aBPq_RDQ?si=U9Jt8AfCMjOx07jH" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen
+        class="rounded-lg shadow"
+      ></iframe>
+    </div>
+    <div class="img w-1/2 flex items-center">
+      <img class="w-full h-80 object-cover rounded-lg shadow" src="assets/img/img.png" alt="Gallery Image">
+    </div>
+  </div>
+</section>
+        </section>
+         <!-- about cariculam section end   here -->
+         <!-- department section here -->
+         <section class="department px-20 mt-12 ">
+             <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+             <h2 class="text-3xl font-bold">About Curriculum</h2>
+             <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+              </div>
+               <div class="cari flex align-center justify-center mt-4">
+                 <div class="department-cards flex gap-4 p-4 mt-4 overflow-hidden">
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                       
+                        <h3 class="text-lg text-center w-64">Diploma in Engineering</h3>
+                        <img class="w-16 h-16 mx-auto" src="assets/logo/dip.svg" alt="Department 1">
+                    </div>
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                        
+                        <h3 class="text-lg text-center w-64">Department of Civil Engineering</h3>
+                        <img class="w-16 h-16 mb-2 mx-auto" src="assets/img/appl.svg" alt="Department 2">
+                    </div>
+                    <div class="card bg-white w-80 h-58 rounded-lg shadow-lg p-4 flex flex-col items-center justify-center">
+                        
+                        <h3 class="text-lg text-center w-64 ">Department of Electrical Engineering</h3>
+                        <img class="w-16 h-16 mb-2 mx-auto" src="assets/img/resu.svg" alt="Department 3">
+                        
+                    </div>
+               </div>
+                  
+                
+         </section>
+
+            <!-- department section end here -->
+
+         <!-- more about cariculam section start   here -->
+        <section class="more-about-curiculam">
+            <section class="other-info px-20 mt-12">
+  <div class="border-b border-neutral-400 px-4 pb-2 flex justify-between items-center py-4">
+    <h2 class="text-2xl font-bold">Other information</h2>
+    <p class="text-right text-purple-600 mt-1"><a href="#">See more...</a></p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 mt-6">
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/oo.png" alt="Our Institute" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Our Institute</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>AT A Glance</li>
+        <li>Principal</li>
+        <li>Vice Principle</li>
+        <li>Contact us</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/in.png" alt="Administration" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Administration</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>Teachers</li>
+        <li>Focal Point Officers</li>
+        <li>Sections, Cells and Committees</li>
+        <li>Staffs</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/he.webp" alt="Student Corner" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Student Corner</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>Class Routine</li>
+        <li>Digital Class Content</li>
+        <li>Semester Plan</li>
+        <li>Stipend Application Form</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/appl.svg" alt="Citizen Charter" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Citizen Charter</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>Citizen Charter</li>
+        <li>Focal Point Officer</li>
+        <li>Monitoring Committee</li>
+        <li>Acts, Rules, Guidelines</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/dip.svg" alt="Annual Performance Plan" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Annual Performance Plan</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>Annual Performance Agreement 2023-24</li>
+        <li>Focal Point Officer</li>
+        <li>APA Implementation Committee</li>
+        <li>Acts, Rules, Guidelines</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6 flex flex-col items-start">
+      <img src="assets/img/resu.svg" alt="Academic Activities" class="w-16 h-16 mb-2">
+      <h3 class="font-semibold text-lg mb-2">Academic Activities</h3>
+      <ul class="list-disc pl-5 text-gray-700 text-sm">
+        <li>Apply for Admission Online</li>
+        <li>Ongoing Curriculum</li>
+        <li>Academic Calendar</li>
+        <li>Examination Results</li>
+      </ul>
+    </div>
+  </div>
+</section>
+        </section>
+         <!-- more about cariculam section end   here -->
+
+<section class="map-section px-20 mt-12">
+  <div class="border-b  border-gray-400 px-4 pb-2 flex justify-center items-center py-4">
+    <h2 class="text-2xl font-bold text-center w-full">Map</h2>
+  </div>
+  <div class="flex justify-center items-center mt-4">
+    <img src="assets/img/Basemap image.png" alt="Sirajganj Map" class="w-full h-80 object-cover rounded-lg shadow">
+  </div>
+  <div class="border-b border-gray-400 px-4 pb-2 flex justify-center items-center py-4 mt-8">
+    <h2 class="text-2xl font-bold text-center w-full">National Anthem & Links</h2>
+  </div>
+</section>
+
+<div class="flex justify-center items-center mt-4">
+  <iframe 
+    width="100%" 
+    height="315" 
+    src="https://www.youtube.com/embed/ZjAEe3GSV34?si=75L1O2wrzMExrAKA" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen
+    class="rounded-lg shadow"
+    style="max-width:900px;"
+  ></iframe>
+</div>
+
+
+
+<section class="px-20 mt-12">
+  <div class="bg-white rounded-lg shadow p-6">
+    <div class="relative">
+      <img src="assets/img/hero.png" alt="Institute" class="w-full h-80 object-cover rounded-lg">
+      <div class="absolute inset-0 flex flex-col items-center justify-center">
+        <img src="assets/logo/down-logo.svg" alt="Facebook" class="w-20 h-20 mb-2">
+        <a href="https://www.facebook.com/groups/yourgroup" target="_blank" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold shadow hover:bg-blue-700 transition">
+          Join Facebook Group
+        </a>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+      <button class="bg-green-700 text-white py-4 rounded font-semibold text-lg hover:bg-green-800 transition">District Branding</button>
+      <button class="bg-green-700 text-white py-4 rounded font-semibold text-lg hover:bg-green-800 transition">Important Links</button>
+      <button class="bg-green-700 text-white py-4 rounded font-semibold text-lg hover:bg-green-800 transition">District Branding</button>
+    </div>
+    <div class="mt-6">
+      <button class="bg-green-700 text-white py-4 w-full rounded font-semibold text-lg hover:bg-green-800 transition">Institute Code</button>
+    </div>
+  </div>
+</section>
+    </main>
+  <!-- main end from here section  -->
+
+   <!-- footer start from here section  -->
+    <footer>
+        <section class="emergency-hotline px-20 mt-12">
+  <div class="border-b border-neutral-400 px-4 pb-2 flex justify-center items-center py-4">
+    <h2 class="text-3xl font-bold text-center w-full">Emergency Hotline</h2>
+  </div>
+  <div class="bg-green-50 rounded-lg shadow p-8 mt-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 justify-items-center">
+      <img src="assets/logo/1.svg" alt="Hotline 1" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/2.svg" alt="Hotline 2" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/3.png" alt="Hotline 3" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/4.png" alt="Hotline 4" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/5" alt="Hotline 5" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/6.png" alt="Hotline 6" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/7.png" alt="Hotline 7" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/8.png" alt="Hotline 8" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/9.png" alt="Hotline 9" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/10.png" alt="Hotline 10" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/11.png" alt="Hotline 11" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/12.png" alt="Hotline 12" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/13.png" alt="Hotline 13" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/14.png" alt="Hotline 14" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/15.png" alt="Hotline 15" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+      <img src="assets/logo/16.png" alt="Hotline 16" class="bg-green-100 rounded-lg shadow p-2 w-32 h-24 object-contain">
+   
+</section>
+ </div>
+    <hr class="my-8 border-2 rounded-sm w-180 mx-auto border-gray-300">
+  </div>
+  <section class="px-20 mt-20 flex justify-between">
+     <div class="text-gray-700 text-sm mb-4">
+      <p>Planning and Implementation:</p>
+      <p>Cabinet Division &nbsp; a2i &nbsp; BCC &nbsp; DOICT &nbsp; BASIS</p>
+      <p class="mt-2">Site was last update: 16-08-2025 (12.00)</p>
+    </div>
+    <div class="flex flex-wrap gap-6 items-center ">
+      <img src="assets/logo/footer.svg" alt="a2i" class="h-10">
+      
+    </div>
+  </section>
+    </footer>
+ <!-- footer end from here section  -->
+
+</body>
+</html>
